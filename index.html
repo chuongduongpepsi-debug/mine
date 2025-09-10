@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mine - Dự Án Cá Nhân</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .container {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 600px;
+            width: 90%;
+        }
+        
+        h1 {
+            color: #667eea;
+            margin-bottom: 1rem;
+            font-size: 2.5rem;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .feature {
+            padding: 1rem;
+            background: #f8f9fa;
+            border-radius: 5px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .feature h3 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+        
+        .cta {
+            background: #667eea;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 1rem;
+            transition: background 0.3s;
+        }
+        
+        .cta:hover {
+            background: #5a6fd8;
+        }
+        
+        .github-link {
+            color: #667eea;
+            text-decoration: none;
+            margin-top: 1rem;
+            display: inline-block;
+        }
+        
+        .github-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✨ Mine</h1>
+        <p class="subtitle">Chào mừng đến với dự án cá nhân của tôi</p>
+        
+        <div class="features">
+            <div class="feature">
+                <h3>🚀 Đơn giản</h3>
+                <p>Thiết kế gọn gàng và dễ sử dụng</p>
+            </div>
+            <div class="feature">
+                <h3>⚡ Nhanh chóng</h3>
+                <p>Tối ưu hóa hiệu suất tối đa</p>
+            </div>
+            <div class="feature">
+                <h3>🎯 Hiệu quả</h3>
+                <p>Tập trung vào kết quả</p>
+            </div>
+        </div>
+        
+        <p>Đây là landing page đơn giản cho dự án Mine. Dự án này đang trong quá trình phát triển và sẽ được cập nhật thường xuyên.</p>
+        
+        <a href="#" class="cta">Bắt đầu ngay</a>
+        
+        <br><br>
+        <a href="https://github.com/chuongduongpepsi-debug/mine" class="github-link">
+            🔗 Xem trên GitHub
+        </a>
+    </div>
+</body>
+</html>
